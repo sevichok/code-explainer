@@ -1,0 +1,18 @@
+# node
+node_modules/
+**/node_modules/
+
+# build outputs
+client/build/
+server/dist/
+
+# envs
+*.env
+server/.env
+client/.env.local
+
+# system
+.DS_Store
+.vscode/
+npm-debug.log*
+yarn-error.log*
