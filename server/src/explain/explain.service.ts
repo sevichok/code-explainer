@@ -18,7 +18,7 @@ ${code}
 \`\`\``;
 
     const response = await this.client.chat.completions.create({
-      model: 'gpt-5o-nano',
+      model: 'gpt-5-nano',
       messages: [
         { role: 'system', content: 'You are a helpful code explainer.' },
         { role: 'user', content: prompt },
